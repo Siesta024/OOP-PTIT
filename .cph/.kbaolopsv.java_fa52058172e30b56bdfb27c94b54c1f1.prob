@@ -1,0 +1,1 @@
+{"name":"Local: kbaolopsv","url":"d:\\Code\\coptit\\OOP-PTIT\\kbaolopsv.java","tests":[{"id":1796385595151,"input":"Nguyen Hoa Binh\nD20CQCN04-B\n2/2/2002\n2","output":"B20DCCN001 Nguyen Hoa Binh D20CQCN04-B 02/02/2002 2.00"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Code\\coptit\\OOP-PTIT\\kbaolopsv.java","group":"local","local":true}
